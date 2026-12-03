@@ -3,11 +3,10 @@ Análise Exploratória: Stack Overflow 2024 Developer Survey (Adoção de IA)
 Disciplina: Análises de Negócios com Uso de Big Data (AV3)
 Instituição: UNIJORGE
 👥 Integrantes do Grupo
-
-  -ANA LUÍSA ANDRADE VASCONCELOS
-  -ANDRESSA RIBEIRO ANDRADE DE SOUZA
-  -BEATRIZ BISPO GONÇALVES DA SILVA
-  -LETICIA PINHEIRO DA SILVA
+  - ANA LUÍSA ANDRADE VASCONCELOS
+  - ANDRESSA RIBEIRO ANDRADE DE SOUZA
+  - BEATRIZ BISPO GONÇALVES DA SILVA
+  - LETICIA PINHEIRO DA SILVA
 
 🎯 Objetivo do Projeto
 
