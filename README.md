@@ -16,9 +16,9 @@ O objetivo deste trabalho é realizar uma análise exploratória sobre a adoçã
 
 ## Fonte dos Dados
 
-**Base:** Stack Overflow 2024 Developer Survey
-**Link do Dataset Original:** https://github.com/StackExchange/Survey/blob/main/packages/archive/2024
-**Data de Acesso:** 30/11/2026
+- **Base:** Stack Overflow 2024 Developer Survey
+- **Link do Dataset Original:** https://github.com/StackExchange/Survey/blob/main/packages/archive/2024
+- **Data de Acesso:** 30/11/2026
 
 ### Arquivos Utilizados e Tamanho Total (164,2 MB):
 - **`Results.csv` (**152 MB**):** 65.437 registros e 87 variáveis originais.
