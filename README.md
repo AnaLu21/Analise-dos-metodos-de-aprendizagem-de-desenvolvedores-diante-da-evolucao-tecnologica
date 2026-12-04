@@ -1,4 +1,4 @@
-# Análise Exploratória: Stack Overflow 2024 Developer Survey (Adoção de IA)
+# Análise Exploratória: Stack Overflow 2024 Developer Survey 
 
 **Disciplina:** Análises de Negócios com Uso de Big Data (AV3)
 
