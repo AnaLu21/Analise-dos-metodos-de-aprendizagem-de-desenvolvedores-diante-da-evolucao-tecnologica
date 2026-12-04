@@ -21,9 +21,9 @@ O objetivo deste trabalho é realizar uma análise exploratória sobre a adoçã
 **Data de Acesso:** 30/11/2026
 
 ### Arquivos Utilizados e Tamanho Total (164,2 MB):
-**`Results.csv` (**152 MB**):** 65.437 registros e 87 variáveis originais.
-**`Schema.csv` (**12,2 MB**):** dicionário de perguntas e estrutura das variáveis.
-**Recorte Analítico:** 22 variáveis selecionadas (`11,0+ MB` em memória no `DataFrame`).
+- **`Results.csv` (**152 MB**):** 65.437 registros e 87 variáveis originais.
+- **`Schema.csv` (**12,2 MB**):** dicionário de perguntas e estrutura das variáveis.
+- **Recorte Analítico:** 22 variáveis selecionadas (`11,0+ MB` em memória no `DataFrame`).
 
 ## Ambiente de Execução e Ferramentas
 - O projeto foi desenvolvido em Python.
@@ -33,6 +33,6 @@ O objetivo deste trabalho é realizar uma análise exploratória sobre a adoçã
 
 ## Como reproduzir:
 1. Clone este repositório.
-2. Instale as dependências executando: pip install -r requirements.txt
-3. Baixe o arquivo de dados original no link acima e coloque na pasta data/.
-4. Execute o notebook 01_preparacao_e_analise.ipynb de cima para baixo.
+2. Baixe o arquivo de dados original no link acima
+3. No Google Colab, importe os arquivos de dados
+4. Carregue o arquivo Trabalho_Nirton.ipynb no Google Colab e o execute
