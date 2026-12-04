@@ -1,14 +1,14 @@
 # Análise Exploratória: Stack Overflow 2024 Developer Survey 
 
-**Disciplina:** Análises de Negócios com Uso de Big Data (AV3)
+**Disciplina:** Análises de Negócios com Uso de Big Data 
 
 **Instituição:** Centro Universitário Jorge Amado
 
 **Integrantes do Grupo**
-  - ANA LUÍSA ANDRADE VASCONCELOS
-  - ANDRESSA RIBEIRO ANDRADE DE SOUZA
-  - BEATRIZ BISPO GONÇALVES DA SILVA
-  - LETICIA PINHEIRO DA SILVA
+- Ana Luísa Andrade Vasconcelos
+- Andressa Ribeiro Andrade de Souza
+- Beatriz Bispo Gonçalves da Silva
+- Leticia Pinheiro da Silva
 
 ## Objetivo do Projeto
 
@@ -16,30 +16,23 @@ O objetivo deste trabalho é realizar uma análise exploratória sobre a adoçã
 
 ## Fonte dos Dados
 
-    Base: Stack Overflow 2024 Developer Survey
+**Base:** Stack Overflow 2024 Developer Survey
+**Link do Dataset Original:** https://github.com/StackExchange/Survey/blob/main/packages/archive/2024
+**Data de Acesso:** 30/11/2026
 
-    Link do Dataset Original: https://github.com/StackExchange/Survey/blob/main/packages/archive/2024
+### Arquivos Utilizados e Tamanho Total (164,2 MB):
+**`Results.csv` (**152 MB**):** 65.437 registros e 87 variáveis originais.
+**`Schema.csv` (**12,2 MB**):** dicionário de perguntas e estrutura das variáveis.
+**Recorte Analítico:** 22 variáveis selecionadas (`11,0+ MB` em memória no `DataFrame`).
 
-    Data de Acesso: 30/11/2026
-
-    **Arquivos Utilizados e Tamanho Total (164,2 MB):**
-  * `Results.csv` (**152 MB**): 65.437 registros e 87 variáveis originais.
-  * `Schema.csv` (**12,2 MB**): dicionário de perguntas e estrutura das variáveis.
-* **Recorte Analítico:** 22 variáveis selecionadas (`11,0+ MB` em memória no `DataFrame`).
 ## Ambiente de Execução e Ferramentas
+- O projeto foi desenvolvido em Python.
+- **Versão do Python:** 3.10
+- **Ambiente:** Google Colab
+- **Bibliotecas principais:** pandas, matplotlib, seaborn, numpy.
 
-O projeto foi desenvolvido em Python.
-
-    Versão do Python: 3.10
-
-    Bibliotecas principais: pandas, matplotlib, seaborn, numpy.
-
-    Como reproduzir:
-
-        Clone este repositório.
-
-        Instale as dependências executando: pip install -r requirements.txt
-
-        Baixe o arquivo de dados original no link acima e coloque na pasta data/.
-
-        Execute o notebook 01_preparacao_e_analise.ipynb de cima para baixo.
+## Como reproduzir:
+1. Clone este repositório.
+2. Instale as dependências executando: pip install -r requirements.txt
+3. Baixe o arquivo de dados original no link acima e coloque na pasta data/.
+4. Execute o notebook 01_preparacao_e_analise.ipynb de cima para baixo.
