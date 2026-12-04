@@ -32,7 +32,7 @@ O objetivo deste trabalho é realizar uma análise exploratória sobre a adoçã
 - **Bibliotecas principais:** pandas, matplotlib, seaborn, numpy.
 
 ## Como reproduzir:
-1. Clone este repositório.
+1. Baixe o arquivo Trabalho_Nirton.ipynb
 2. Baixe o arquivo de dados original no link acima
 3. No Google Colab, importe os arquivos de dados
 4. Carregue o arquivo Trabalho_Nirton.ipynb no Google Colab e o execute
