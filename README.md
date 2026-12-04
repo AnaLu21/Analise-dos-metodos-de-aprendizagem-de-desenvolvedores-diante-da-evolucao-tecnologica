@@ -1,17 +1,20 @@
-Análise Exploratória: Stack Overflow 2024 Developer Survey (Adoção de IA)
+# Análise Exploratória: Stack Overflow 2024 Developer Survey (Adoção de IA)
 
-Disciplina: Análises de Negócios com Uso de Big Data (AV3)
-Instituição: UNIJORGE
-👥 Integrantes do Grupo
+**Disciplina:** Análises de Negócios com Uso de Big Data (AV3)
+
+**Instituição:** Centro Universitário Jorge Amado
+
+**Integrantes do Grupo**
   - ANA LUÍSA ANDRADE VASCONCELOS
   - ANDRESSA RIBEIRO ANDRADE DE SOUZA
   - BEATRIZ BISPO GONÇALVES DA SILVA
   - LETICIA PINHEIRO DA SILVA
 
-🎯 Objetivo do Projeto
+## Objetivo do Projeto
 
 O objetivo deste trabalho é realizar uma análise exploratória sobre a adoção de ferramentas de Inteligência Artificial (IA) por desenvolvedores de software. Busca-se compreender como a IA impacta os métodos de aprendizagem, a produtividade e quais são as percepções de benefícios, riscos e desafios técnicos associados a essas ferramentas.
-📊 Fonte dos Dados
+
+## Fonte dos Dados
 
     Base: Stack Overflow 2024 Developer Survey
 
@@ -19,9 +22,9 @@ O objetivo deste trabalho é realizar uma análise exploratória sobre a adoçã
 
     Data de Acesso: 30/11/2026
 
-    Versão/Arquivos Utilizados: Schema.csv, contendo 65.437 registros e 87 variáveis originais.
+    Versão/Arquivos Utilizados: Schema.csv e Results.csv, contendo 65.437 registros e 87 variáveis originais.
 
-🛠️ Ambiente de Execução e Ferramentas
+## Ambiente de Execução e Ferramentas
 
 O projeto foi desenvolvido em Python.
 
