@@ -22,13 +22,15 @@ O objetivo deste trabalho é realizar uma análise exploratória sobre a adoçã
 
     Data de Acesso: 30/11/2026
 
-    Versão/Arquivos Utilizados: Schema.csv e Results.csv, contendo 65.437 registros e 87 variáveis originais.
-
+    **Arquivos Utilizados e Tamanho Total (164,2 MB):**
+  * `Results.csv` (**152 MB**): 65.437 registros e 87 variáveis originais.
+  * `Schema.csv` (**12,2 MB**): dicionário de perguntas e estrutura das variáveis.
+* **Recorte Analítico:** 22 variáveis selecionadas (`11,0+ MB` em memória no `DataFrame`).
 ## Ambiente de Execução e Ferramentas
 
 O projeto foi desenvolvido em Python.
 
-    Versão do Python: [Ex: 3.10]
+    Versão do Python: 3.10
 
     Bibliotecas principais: pandas, matplotlib, seaborn, numpy.
 
